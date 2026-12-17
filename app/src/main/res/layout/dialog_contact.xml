@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+    <EditText android:id="@+id/dName" style="@style/Input" android:hint="Name" android:inputType="textPersonName" />
+    <EditText android:id="@+id/dPhone" style="@style/Input" android:hint="Phone (e.g. 03001234567)" android:inputType="phone" />
+    <EditText android:id="@+id/dRel" style="@style/Input" android:hint="Relation (Mom, Friend...)" android:inputType="text" />
+</LinearLayout>

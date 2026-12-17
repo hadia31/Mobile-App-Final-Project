@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_call" android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="90dp" android:paddingBottom="60dp">
+    <TextView android:id="@+id/fcStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Incoming call…" android:textColor="#D1C4E9" android:textSize="16sp" />
+    <TextView android:layout_width="110dp" android:layout_height="110dp" android:layout_marginTop="30dp" android:background="@drawable/bg_circle_light" android:gravity="center" android:text="👩" android:textSize="52sp" />
+    <TextView android:id="@+id/fcName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:textColor="@color/white" android:textSize="34sp" android:textStyle="bold" />
+    <TextView android:id="@+id/fcNum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textColor="#D1C4E9" android:textSize="16sp" />
+    <Chronometer android:id="@+id/fcTimer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="@color/white" android:textSize="20sp" android:visibility="gone" />
+    <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="horizontal">
+        <TextView android:id="@+id/btnDecline" android:layout_width="76dp" android:layout_height="76dp" android:layout_marginEnd="56dp" android:background="@drawable/circle_red" android:gravity="center" android:text="✖" android:textColor="@color/white" android:textSize="28sp" />
+        <TextView android:id="@+id/btnAnswer" android:layout_width="76dp" android:layout_height="76dp" android:background="@drawable/circle_green" android:gravity="center" android:text="📞" android:textSize="30sp" />
+    </LinearLayout>
+</LinearLayout>

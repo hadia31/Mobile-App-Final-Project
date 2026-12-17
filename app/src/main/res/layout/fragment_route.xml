@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <include layout="@layout/view_header" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <EditText android:id="@+id/etFrom" style="@style/Input" android:hint="Start" android:text="My Location" />
+            <EditText android:id="@+id/etTo" style="@style/Input" android:hint="Destination (e.g. Kahuta Bus Stand)" android:inputType="text" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnFind" style="@style/Btn" android:text="🛡️  Find Safest Route" />
+            <com.hadia.safeher.RouteMapView android:id="@+id/map" android:layout_width="match_parent" android:layout_height="260dp" android:layout_marginTop="16dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="16dp">
+                <TextView android:id="@+id/tvScore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Safe Score — / 100" android:textColor="@color/green" android:textSize="22sp" android:textStyle="bold" />
+                <ProgressBar android:id="@+id/bar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:max="100" android:progressTint="@color/green_bright" />
+                <TextView android:id="@+id/tvTips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:lineSpacingExtra="4dp" android:text="Enter a destination to see the safest route." android:textColor="@color/grey" android:textSize="14sp" />
+            </LinearLayout>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnMaps" style="@style/Btn" android:layout_marginTop="14dp" android:text="Open in Google Maps" app:backgroundTint="@color/green" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

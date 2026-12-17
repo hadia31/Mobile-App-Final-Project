@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <include layout="@layout/view_header" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="14dp" android:text="Get out of an uncomfortable situation — a realistic incoming call will ring on your phone." android:textColor="@color/grey" android:textSize="14sp" />
+            <EditText android:id="@+id/etName" style="@style/Input" android:hint="Caller name" android:text="Mom" />
+            <EditText android:id="@+id/etNum" style="@style/Input" android:hint="Caller number" android:inputType="phone" android:text="+92 300 1234567" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Call after" android:textColor="@color/text" android:textStyle="bold" />
+            <RadioGroup android:id="@+id/rgDelay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rb5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="5 sec" />
+                <RadioButton android:id="@+id/rb10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10 sec" />
+                <RadioButton android:id="@+id/rb30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="30 sec" />
+            </RadioGroup>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnStart" style="@style/Btn" android:text="📞  Start Fake Call" />
+            <TextView android:id="@+id/tvInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:textColor="@color/purple" android:textStyle="bold" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

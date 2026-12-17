@@ -1,0 +1,186 @@
+[
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_bubble_bot.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_bubble_bot.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_item_tile.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/item_tile.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_fragment_journey_tracking.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/fragment_journey_tracking.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_activity_journey_tracking.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/activity_journey_tracking.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_gradient.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_call.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_call.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_fragment_route.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/fragment_route.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_activity_onboarding.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_sos_oval.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_sos_oval.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_ic_home.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_circle_white.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_circle_white.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_pill.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_pill.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_ic_launcher.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_item_row.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/item_row.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_activity_splash.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_activity_main.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_fragment_history.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_activity_journey_tracking2.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/activity_journey_tracking2.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_sos_card.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_sos_card.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_fragment_fakecall.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/fragment_fakecall.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_fragment_places.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/fragment_places.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_view_header.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/view_header.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_fragment_sos.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/fragment_sos.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_activity_fakecall.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/activity_fakecall.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_circle_green.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/circle_green.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_dialog_contact.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/dialog_contact.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_ic_profile.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_ic_contacts.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/ic_contacts.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_circle_light.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_circle_light.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_fragment_home.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_item_onboarding.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/item_onboarding.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_input.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_fragment_timer.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/fragment_timer.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_fragment_assistant.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/fragment_assistant.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_card.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_fragment_profile.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_bubble_user.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_bubble_user.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_pill_red.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_pill_red.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_ic_map.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_activity_auth.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/activity_auth.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/layout_fragment_contacts.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/layout/fragment_contacts.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_circle_red.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/circle_red.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_safeher_header.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_safeher_header.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_bg_header.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/bg_header.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/drawable_ic_sos.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/drawable/ic_sos.xml"
+    },
+    {
+        "merged": "com.hadia.safeher.app-debug-38:/menu_bottom_nav.xml.flat",
+        "source": "com.hadia.safeher.app-main-40:/menu/bottom_nav.xml"
+    }
+]

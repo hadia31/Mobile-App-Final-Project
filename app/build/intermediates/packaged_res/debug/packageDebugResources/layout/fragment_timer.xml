@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <include layout="@layout/view_header" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="14dp" android:text="Travelling alone? If you don't tap 'I'm Safe' before time ends, SOS is sent automatically." android:textColor="@color/grey" android:textSize="14sp" />
+            <TextView android:id="@+id/tvTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:gravity="center" android:paddingTop="36dp" android:paddingBottom="36dp" android:text="00:00" android:textColor="@color/purple_dark" android:textSize="60sp" android:textStyle="bold" />
+            <RadioGroup android:id="@+id/rgTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" android:orientation="horizontal">
+                <RadioButton android:id="@+id/r1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="1 min (demo)" />
+                <RadioButton android:id="@+id/r10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10 min" />
+                <RadioButton android:id="@+id/r30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="30 min" />
+            </RadioGroup>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnStart" style="@style/Btn" android:text="⏱️  Start Safety Timer" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnSafe" style="@style/Btn" android:layout_marginTop="12dp" android:text="✅  I'm Safe" android:visibility="gone" app:backgroundTint="@color/green" />
+            <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:textColor="@color/purple" android:textStyle="bold" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
